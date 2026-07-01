@@ -1,0 +1,8 @@
+openai
+anthropic
+langchain
+chromadb
+fastapi
+uvicorn
+pytest
+python-dotenv
